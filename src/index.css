@@ -1,0 +1,8 @@
+body{
+  font-family: sans-serif;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #C9C9C9;
+}
